@@ -82,7 +82,7 @@ A sales analytics dashboard with interactive slicers, donut charts, category com
 An interactive sales dashboard with dynamic KPI cards, monthly trends, category breakdowns, sales rep performance, linked slicers, and a geographic profit map.
 **Tools:** `Excel` · `PivotTables` · `PivotCharts`
 
-> Explore interactive previews and walkthroughs on my [portfolio](https://psvatanak.vercel.app/#work), or browse more experiments in my [repositories](https://github.com/5H13BYYY?tab=repositories).
+> Explore interactive previews and walkthroughs on my [portfolio](https://psvatanak.vercel.app/#work), or browse more experiments in my [repositories](https://github.com/5H31BYYY?tab=repositories).
 
 ---
 
