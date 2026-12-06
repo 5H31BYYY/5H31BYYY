@@ -1,0 +1,67 @@
+name: Interactive Next-Project Poll
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  tally-vote:
+    if: startsWith(github.event.issue.title, 'vote|')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Process vote and update README
+        id: vote
+        env:
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+          ISSUE_USER: ${{ github.event.issue.user.login }}
+        run: python3 scripts/update_poll.py
+
+      - name: Commit updated poll results
+        if: steps.vote.outputs.valid == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/poll.json README.md
+          git diff --cached --quiet || git commit -m "chore(poll): tally vote from @${{ github.event.issue.user.login }} [skip ci]"
+          git push
+
+      - name: Thank voter and close issue
+        uses: actions/github-script@v7
+        env:
+          VOTE_VALID: ${{ steps.vote.outputs.valid }}
+          VOTE_LABEL: ${{ steps.vote.outputs.label }}
+          VOTE_TOTAL: ${{ steps.vote.outputs.total }}
+        with:
+          script: |
+            const user = context.payload.issue.user.login;
+            const valid = process.env.VOTE_VALID === 'true';
+            const label = process.env.VOTE_LABEL;
+            const total = process.env.VOTE_TOTAL;
+
+            const body = valid
+              ? `Thanks @${user}! Your vote for **${label}** has been counted (${total} total vote${total === '1' ? '' : 's'}). ✦\n\nCheck the live results on the [profile README](https://github.com/5H31BYYY#poll)!`
+              : `Hey @${user}! I couldn't match that vote option. Pick one of the options directly from the [profile README](https://github.com/5H31BYYY#poll) to cast your vote!`;
+
+            await github.rest.issues.createComment({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: context.issue.number,
+              body,
+            });
+
+            await github.rest.issues.update({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: context.issue.number,
+              state: 'closed',
+              state_reason: valid ? 'completed' : 'not_planned',
+            });

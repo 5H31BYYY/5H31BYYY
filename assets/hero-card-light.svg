@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 276" width="860" height="276" role="img" aria-label="PHAUT Sovannvatanak — AI student, data explorer, and builder">
+  <defs>
+    <radialGradient id="glowVioletLight" cx="76%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#805cff" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#805cff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowLimeLight" cx="14%" cy="88%" r="42%">
+      <stop offset="0%" stop-color="#c9ff45" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#c9ff45" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dotGridLight" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#171718" fill-opacity="0.08"/>
+    </pattern>
+    <clipPath id="cardClipLight">
+      <rect x="2" y="2" width="856" height="272" rx="18"/>
+    </clipPath>
+    <style>
+      .mono { font-family: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', 'Cascadia Code', Menlo, Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif; }
+      .serif { font-family: Georgia, 'Times New Roman', serif; }
+
+      @keyframes pulseRing {
+        0%, 100% { opacity: 0.55; transform: scale(1); }
+        50% { opacity: 0.12; transform: scale(1.65); }
+      }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes floatA {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-4px); }
+      }
+      @keyframes floatB {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(4px); }
+      }
+      @keyframes twinkle {
+        0%, 100% { opacity: 0.95; }
+        50% { opacity: 0.25; }
+      }
+
+      .status-ring {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: pulseRing 2.6s ease-in-out infinite;
+      }
+      .cursor { animation: blink 1.1s step-end infinite; }
+      .pill-a { animation: floatA 4.2s ease-in-out infinite; }
+      .pill-b { animation: floatB 4.8s ease-in-out infinite; }
+      .spark-a { animation: twinkle 3.2s ease-in-out infinite; }
+      .spark-b { animation: twinkle 3.8s ease-in-out 1.4s infinite; }
+
+      @media (prefers-reduced-motion: reduce) {
+        .status-ring, .cursor, .pill-a, .pill-b, .spark-a, .spark-b { animation: none; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClipLight)">
+    <rect x="2" y="2" width="856" height="272" rx="18" fill="#f2efe7"/>
+    <rect x="2" y="2" width="856" height="272" fill="url(#dotGridLight)"/>
+    <rect x="2" y="2" width="856" height="272" fill="url(#glowVioletLight)"/>
+    <rect x="2" y="2" width="856" height="272" fill="url(#glowLimeLight)"/>
+
+    <!-- Subtle decorative orbits -->
+    <circle cx="656" cy="140" r="168" fill="none" stroke="#171718" stroke-opacity="0.08" stroke-dasharray="4 6"/>
+    <circle cx="656" cy="140" r="126" fill="none" stroke="#7657ef" stroke-opacity="0.18"/>
+
+    <!-- Left column: Hero Copy -->
+    <circle class="status-ring" cx="43" cy="46" r="6" fill="#52b837"/>
+    <circle cx="43" cy="46" r="4" fill="#52b837"/>
+    <text x="58" y="50" class="mono" font-size="11" letter-spacing="1.4" fill="#5f5c56">AI STUDENT · DATA EXPLORER · BUILDER</text>
+
+    <text x="36" y="102" class="sans" font-size="37" font-weight="700" letter-spacing="-1.2" fill="#171718">I turn data into</text>
+    <text x="36" y="146" class="serif" font-size="40" font-style="italic" letter-spacing="-0.8" fill="#7657ef">clear stories.</text>
+
+    <text x="36" y="182" class="sans" font-size="14" font-weight="600" fill="#1e1e20">PHAUT Sovannvatanak</text>
+    <text x="36" y="203" class="sans" font-size="12.5" fill="#5f5c56">Phnom Penh, Cambodia  ·  AUPP (AI) &amp; IFL, RUPP (English Lit)</text>
+
+    <!-- Status Badges -->
+    <rect x="36" y="222" width="150" height="26" rx="13" fill="#171718"/>
+    <text x="111" y="239" class="mono" font-size="10.5" font-weight="700" letter-spacing="0.6" text-anchor="middle" fill="#c9ff45">AVAILABLE FOR WORK</text>
+
+    <rect x="196" y="222" width="136" height="26" rx="13" fill="#ffffff" stroke="#d5d0c4" stroke-width="1"/>
+    <text x="264" y="239" class="mono" font-size="10.5" font-weight="600" letter-spacing="0.5" text-anchor="middle" fill="#171718">PSV. PORTFOLIO ↗</text>
+
+    <!-- Right column: craft.tsx code card (dark contrast editor card like portfolio) -->
+    <g>
+      <rect x="464" y="36" width="360" height="202" rx="14" fill="#17171c" stroke="#2c2c36" stroke-width="1.2"/>
+      <!-- Window chrome -->
+      <circle cx="484" cy="54" r="4.5" fill="#ff5f56"/>
+      <circle cx="498" cy="54" r="4.5" fill="#ffbd2e"/>
+      <circle cx="512" cy="54" r="4.5" fill="#27c93f"/>
+      <text x="808" y="58" class="mono" font-size="11" text-anchor="end" fill="#8b8882">craft.tsx</text>
+      <line x1="464" y1="70" x2="824" y2="70" stroke="#2a2a36" stroke-width="1"/>
+
+      <!-- Code lines -->
+      <text x="480" y="95" class="mono" font-size="12">
+        <tspan fill="#5c5a66">01  </tspan><tspan fill="#ff79c6">const</tspan><tspan fill="#f1eee7"> </tspan><tspan fill="#8be9fd">developer</tspan><tspan fill="#f1eee7"> = {</tspan>
+      </text>
+      <text x="480" y="116" class="mono" font-size="12">
+        <tspan fill="#5c5a66">02  </tspan><tspan fill="#d4d1cb">  name: </tspan><tspan fill="#c9ff45">'Sovannvatanak'</tspan><tspan fill="#8b8882">,</tspan>
+      </text>
+      <text x="480" y="137" class="mono" font-size="12">
+        <tspan fill="#5c5a66">03  </tspan><tspan fill="#d4d1cb">  focus: </tspan><tspan fill="#c9ff45">'AI + analytics'</tspan><tspan fill="#8b8882">,</tspan>
+      </text>
+      <text x="480" y="158" class="mono" font-size="12">
+        <tspan fill="#5c5a66">04  </tspan><tspan fill="#d4d1cb">  tools: [</tspan><tspan fill="#7de2d1">'Python'</tspan><tspan fill="#8b8882">, </tspan><tspan fill="#7de2d1">'R'</tspan><tspan fill="#8b8882">, </tspan><tspan fill="#7de2d1">'SQL'</tspan><tspan fill="#d4d1cb">]</tspan><tspan fill="#8b8882">,</tspan>
+      </text>
+      <text x="480" y="179" class="mono" font-size="12">
+        <tspan fill="#5c5a66">05  </tspan><tspan fill="#d4d1cb">  curiosity: </tspan><tspan fill="#bd93f9">Infinity</tspan><tspan fill="#8b8882">,</tspan>
+      </text>
+      <text x="480" y="200" class="mono" font-size="12">
+        <tspan fill="#5c5a66">06  </tspan><tspan fill="#f1eee7">}</tspan>
+      </text>
+      <rect class="cursor" x="520" y="189" width="7" height="13" rx="1.5" fill="#c9ff45"/>
+
+      <!-- Code footer -->
+      <line x1="464" y1="212" x2="824" y2="212" stroke="#2a2a36" stroke-width="1"/>
+      <circle cx="482" cy="225" r="3" fill="#65c948"/>
+      <text x="491" y="229" class="mono" font-size="10.5" fill="#8b8882">main*</text>
+      <text x="808" y="229" class="mono" font-size="10.5" text-anchor="end" fill="#8b8882">Ln 6, Col 2</text>
+    </g>
+
+    <!-- Floating accent pills & sparkles -->
+    <g class="pill-a">
+      <rect x="706" y="18" width="104" height="22" rx="11" fill="#c9ff45" stroke="#171718" stroke-width="0.75"/>
+      <text x="758" y="33" class="mono" font-size="9.5" font-weight="700" letter-spacing="0.6" text-anchor="middle" fill="#171718">AI EXPLORER</text>
+    </g>
+    <g class="pill-b">
+      <rect x="444" y="234" width="132" height="22" rx="11" fill="#b9b7ff" stroke="#171718" stroke-width="0.75"/>
+      <text x="510" y="249" class="mono" font-size="9.5" font-weight="700" letter-spacing="0.6" text-anchor="middle" fill="#171718">DATA STORYTELLER</text>
+    </g>
+
+    <text class="sans spark-a" x="438" y="54" font-size="16" fill="#7657ef">✦</text>
+    <text class="sans spark-b" x="832" y="252" font-size="14" fill="#7657ef">✦</text>
+  </g>
+
+  <rect x="2" y="2" width="856" height="272" rx="18" fill="none" stroke="#d9d4c7" stroke-width="1.5"/>
+</svg>

@@ -1,0 +1,19 @@
+{
+  "options": {
+    "football": {
+      "label": "⚽ Football Analytics Dashboard",
+      "desc": "Interactive match, tactics & player performance insights",
+      "votes": []
+    },
+    "khmer-nlp": {
+      "label": "🇰🇭 Khmer NLP / Text Tool",
+      "desc": "Practical language & AI experimentation for Khmer text",
+      "votes": []
+    },
+    "ai-study": {
+      "label": "🤖 AI Study Assistant",
+      "desc": "Smart notes, concept breakdowns & interactive quizzes",
+      "votes": []
+    }
+  }
+}

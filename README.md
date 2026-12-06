@@ -2,13 +2,17 @@
 
 <div align="center">
   <a href="https://psvatanak.vercel.app/" target="_blank" rel="noopener noreferrer">
-    <img src="./assets/hero-card.svg" alt="PHAUT Sovannvatanak — I turn data into clear stories." width="100%" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-card.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/hero-card-light.svg" />
+      <img src="./assets/hero-card.svg" alt="PHAUT Sovannvatanak — I turn data into clear stories." width="100%" />
+    </picture>
   </a>
 
   <br />
 
   <a href="https://psvatanak.vercel.app/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1300&color=9E86FF&center=true&vCenter=true&multiline=false&width=680&height=36&lines=I+turn+data+into+clear+stories.;B.S.+Artificial+Intelligence+%40+AUPP+%C2%B7+B.A.+English+Lit+%40+IFL%2C+RUPP;Curious+by+default.+Deliberate+by+habit.;Open+to+internships%2C+collaborations+%26+interesting+problems+%E2%9C%A6" alt="Typing tagline" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1300&color=805CFF&center=true&vCenter=true&multiline=false&width=680&height=36&lines=I+turn+data+into+clear+stories.;B.S.+Artificial+Intelligence+%40+AUPP+%C2%B7+B.A.+English+Lit+%40+IFL%2C+RUPP;Curious+by+default.+Deliberate+by+habit.;Open+to+internships%2C+collaborations+%26+interesting+problems+%E2%9C%A6" alt="Typing tagline" />
   </a>
 
   <br />
@@ -30,6 +34,7 @@
     <a href="#about"><b>🙋 About & Journey</b></a> &nbsp;·&nbsp;
     <a href="#stack"><b>🛠️ Stack & Tools</b></a> &nbsp;·&nbsp;
     <a href="#pulse"><b>📊 GitHub Pulse</b></a> &nbsp;·&nbsp;
+    <a href="#poll"><b>🗳️ Vote Next</b></a> &nbsp;·&nbsp;
     <a href="#contact"><b>📫 Say Hello</b></a>
   </p>
 </div>
@@ -202,12 +207,29 @@
 | **04 · Tools & Deploy** | ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) |
 
 <details>
-  <summary><b>🧭 How I put this stack to work</b></summary>
+  <summary><b>🧠 Interactive ML & Analytics Pipeline (Pan & Zoom)</b></summary>
   <br />
 
-- **Data Exploration & Modeling:** `Python`, `Pandas`, `NumPy`, `SciPy`, `Statsmodels`, `Scikit-learn`, `R`
-- **Interactive Apps & Visualization:** `Streamlit`, `R Shiny`, `Plotly`, `Seaborn`, `Matplotlib`, `Power BI`, `Excel`
-- **Data Storage & Delivery:** `PostgreSQL`, `SQLite`, `SQL`, `Jupyter`, `Git`, `Docker`, `Vercel`
+```mermaid
+flowchart LR
+    A["Raw Data · CSV, SQL, APIs"] --> B["EDA & Cleaning · Pandas, R, Statsmodels"]
+    B --> C{"Goal"}
+    C -->|"Prediction"| D["Modeling & Tuning · Scikit-learn, Random Forest"]
+    C -->|"Insights"| E["KPIs & Visuals · Power BI, Excel, Plotly"]
+    D --> F["Interactive Apps · Streamlit, R Shiny"]
+    E --> G["Decision Dashboards · Slicers, Maps, Trends"]
+    F --> H["Clear Stories & Useful Outcomes ✦"]
+    G --> H
+
+    style A fill:#1b1b22,stroke:#805cff,color:#f1eee7
+    style B fill:#1b1b22,stroke:#805cff,color:#f1eee7
+    style C fill:#805cff,stroke:#b9b7ff,color:#ffffff
+    style D fill:#1b1b22,stroke:#7de2d1,color:#f1eee7
+    style E fill:#1b1b22,stroke:#b9b7ff,color:#f1eee7
+    style F fill:#1b1b22,stroke:#7de2d1,color:#f1eee7
+    style G fill:#1b1b22,stroke:#b9b7ff,color:#f1eee7
+    style H fill:#c9ff45,stroke:#121214,color:#121214
+```
 
 </details>
 
@@ -219,9 +241,39 @@
 
 <div align="center">
   <a href="https://github.com/5H31BYYY?tab=repositories">
-    <img src="https://streak-stats.demolab.com/?user=5H31BYYY&background=121214&border=2a2a32&stroke=2a2a32&ring=805CFF&fire=C9FF45&currStreakNum=F1EEE7&sideNums=F1EEE7&currStreakLabel=C9FF45&sideLabels=B9B7FF&dates=AAA7A1&border_radius=12" alt="GitHub Streak Stats for 5H31BYYY" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=5H31BYYY&background=121214&border=2a2a32&stroke=2a2a32&ring=805CFF&fire=C9FF45&currStreakNum=F1EEE7&sideNums=F1EEE7&currStreakLabel=C9FF45&sideLabels=B9B7FF&dates=AAA7A1&border_radius=12" />
+      <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=5H31BYYY&background=F2EFE7&border=D9D4C7&stroke=D9D4C7&ring=7657EF&fire=7657EF&currStreakNum=171718&sideNums=171718&currStreakLabel=7657EF&sideLabels=5F5C56&dates=5F5C56&border_radius=12" />
+      <img src="https://streak-stats.demolab.com/?user=5H31BYYY&background=121214&border=2a2a32&stroke=2a2a32&ring=805CFF&fire=C9FF45&currStreakNum=F1EEE7&sideNums=F1EEE7&currStreakLabel=C9FF45&sideLabels=B9B7FF&dates=AAA7A1&border_radius=12" alt="GitHub Streak Stats for 5H31BYYY" />
+    </picture>
   </a>
+
+  <br /><br />
+
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/5H31BYYY/5H31BYYY/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/5H31BYYY/5H31BYYY/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/5H31BYYY/5H31BYYY/output/github-contribution-grid-snake-dark.svg" width="100%" />
+  </picture>
 </div>
+
+---
+
+<a id="poll"></a>
+
+## 🗳️ Vote: What Should I Build Next?
+
+> Click **Vote ↗** on any option and hit **Submit new issue** — a GitHub Action automatically tallies your vote and updates the bars below live!
+
+<!-- POLL-START -->
+| Project Idea | Live Results | Cast Vote |
+| :--- | :--- | :---: |
+| **⚽ Football Analytics Dashboard**<br /><sub>Interactive match, tactics & player performance insights</sub> | `░░░░░░░░░░░░` **0%** (0 votes) | [![Vote](https://img.shields.io/badge/Vote-%E2%86%97-805CFF?style=flat-square)](https://github.com/5H31BYYY/5H31BYYY/issues/new?title=vote%7Cfootball&body=Just+click+%22Submit+new+issue%22+below+to+cast+your+vote+for+%E2%9A%BD+Football+Analytics+Dashboard%21) |
+| **🇰🇭 Khmer NLP / Text Tool**<br /><sub>Practical language & AI experimentation for Khmer text</sub> | `░░░░░░░░░░░░` **0%** (0 votes) | [![Vote](https://img.shields.io/badge/Vote-%E2%86%97-805CFF?style=flat-square)](https://github.com/5H31BYYY/5H31BYYY/issues/new?title=vote%7Ckhmer-nlp&body=Just+click+%22Submit+new+issue%22+below+to+cast+your+vote+for+%F0%9F%87%B0%F0%9F%87%AD+Khmer+NLP+%2F+Text+Tool%21) |
+| **🤖 AI Study Assistant**<br /><sub>Smart notes, concept breakdowns & interactive quizzes</sub> | `░░░░░░░░░░░░` **0%** (0 votes) | [![Vote](https://img.shields.io/badge/Vote-%E2%86%97-805CFF?style=flat-square)](https://github.com/5H31BYYY/5H31BYYY/issues/new?title=vote%7Cai-study&body=Just+click+%22Submit+new+issue%22+below+to+cast+your+vote+for+%F0%9F%A4%96+AI+Study+Assistant%21) |
+
+<sub>Total votes: **0** · One vote per GitHub account (voting again switches your pick) · Powered by GitHub Actions</sub>
+<!-- POLL-END -->
 
 ---
 
