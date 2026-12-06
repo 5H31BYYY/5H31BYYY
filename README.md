@@ -1,94 +1,253 @@
-# Hey, I'm PHAUT Sovannvatanak 👋
+<a id="top"></a>
 
-**AI student · Data explorer · Builder** — Phnom Penh, Cambodia
+<div align="center">
+  <a href="https://psvatanak.vercel.app/" target="_blank" rel="noopener noreferrer">
+    <img src="./assets/hero-card.svg" alt="PHAUT Sovannvatanak — I turn data into clear stories." width="100%" />
+  </a>
 
-I turn data into clear stories. I study **Artificial Intelligence** at AUPP and **English Literature** at IFL, RUPP, building practical data analysis and machine-learning projects with clarity at their core.
+  <br />
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-psvatanak.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://psvatanak.vercel.app/)
-[![CV](https://img.shields.io/badge/CV-View%20%26%20Download-4285F4?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/15rIf5RXwYtdLdT_3-efD-hItBKYxK_2Y/view?usp=drive_link)
+  <a href="https://psvatanak.vercel.app/">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1300&color=9E86FF&center=true&vCenter=true&multiline=false&width=680&height=36&lines=I+turn+data+into+clear+stories.;B.S.+Artificial+Intelligence+%40+AUPP+%C2%B7+B.A.+English+Lit+%40+IFL%2C+RUPP;Curious+by+default.+Deliberate+by+habit.;Open+to+internships%2C+collaborations+%26+interesting+problems+%E2%9C%A6" alt="Typing tagline" />
+  </a>
 
----
+  <br />
 
-## 🙋 About & Journey
+  <p>
+    <a href="https://psvatanak.vercel.app/">
+      <img src="https://img.shields.io/badge/Portfolio-psvatanak.vercel.app-121214?style=for-the-badge&logo=vercel&logoColor=C9FF45" alt="Portfolio" />
+    </a>
+    <a href="https://drive.google.com/file/d/15rIf5RXwYtdLdT_3-efD-hItBKYxK_2Y/view?usp=drive_link">
+      <img src="https://img.shields.io/badge/CV-View_%26_Download-805CFF?style=for-the-badge&logo=googledrive&logoColor=white" alt="CV" />
+    </a>
+    <a href="https://github.com/5H31BYYY/5H31BYYY/issues/new?title=%F0%9F%91%8B+Hey+Sovannvatanak!&body=Hi+Sovannvatanak%2C+I+stopped+by+your+GitHub+profile+and+wanted+to+say+hello!">
+      <img src="https://img.shields.io/badge/Guestbook-Say_Hello_%F0%9F%91%8B-C9FF45?style=for-the-badge&logo=github&logoColor=121214" alt="Say Hello" />
+    </a>
+  </p>
 
-- 🎓 Pursuing a **B.S. in Artificial Intelligence** at **AUPP** — intelligent systems, data analysis, machine learning, and deep learning
-- 📚 Pursuing a **B.A. in English Literature** at **IFL, RUPP** — literature, language, and communication alongside technical study
-- 🔬 Building independent **Data & AI** projects that turn real data into useful, understandable results
-- 🌏 Cambodian, Khmer–English bilingual, and a French beginner
-- ⚽ Outside of code: football, music, and travel
-- 💼 Open to internships, collaborations, and interesting problems
-
----
-
-## 🛠️ Stack & Tools
-
-**Languages**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=flat-square&logo=mathworks&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white)
-
-**Libraries**
-
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logoColor=white)
-![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-4C8CBF?style=flat-square&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Statsmodels](https://img.shields.io/badge/Statsmodels-3F51B5?style=flat-square&logoColor=white)
-![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-
-**Platforms**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-
-**Tools & Deploy**
-
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+  <p>
+    <a href="#work"><b>🚀 Selected Work</b></a> &nbsp;·&nbsp;
+    <a href="#about"><b>🙋 About & Journey</b></a> &nbsp;·&nbsp;
+    <a href="#stack"><b>🛠️ Stack & Tools</b></a> &nbsp;·&nbsp;
+    <a href="#pulse"><b>📊 GitHub Pulse</b></a> &nbsp;·&nbsp;
+    <a href="#contact"><b>📫 Say Hello</b></a>
+  </p>
+</div>
 
 ---
+
+<a id="work"></a>
 
 ## 🚀 Selected Work
 
-### 🛵 [Zomato Delivery Time Predictor](https://delitimeprediction.streamlit.app/) · *Machine Learning*
-A **Streamlit** app that estimates food delivery time from route distance, traffic, weather, courier, and order details using a tuned machine learning model — with factor impact breakdowns, side-by-side scenario comparisons, and model evaluation.
-**Tools:** `Python` · `Scikit-learn` · `Streamlit`
+> Click any preview to open the live project, or expand **Walkthrough** to inspect the goal, outcome, and key features.
 
-### 🩺 [Diabetes Risk Predictor](https://psvatanak.shinyapps.io/Diabetes_Risk_Predictor/) · *Machine Learning*
-An interactive **R Shiny** web app that predicts diabetes risk from patient health metrics using a **random forest** model with a tuned clinical decision threshold and EDA-driven feature analysis.
-**Tools:** `R` · `Shiny` · `Random Forest`
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🛵 Zomato Delivery Time Predictor</h3>
+      <p><code>Machine Learning</code> · <code>Python</code> · <code>Scikit-learn</code> · <code>Streamlit</code></p>
+      <a href="https://delitimeprediction.streamlit.app/">
+        <img src="https://psvatanak.vercel.app/projects/zomato_app.png" alt="Zomato Delivery Time Predictor preview" width="100%" />
+      </a>
+      <p>A Streamlit app that estimates food delivery time from route distance, traffic, weather, courier, and order details using a tuned ML model.</p>
+      <p>
+        <a href="https://delitimeprediction.streamlit.app/"><b>Open Live App ↗</b></a> &nbsp;·&nbsp;
+        <a href="https://github.com/5H31BYYY/DSC_Final"><b>Source Repo ↗</b></a>
+      </p>
+      <details>
+        <summary><b>▸ Explore Walkthrough & Details</b></summary>
+        <br />
+        <b>Goal:</b> Estimate how long a food order may take to arrive based on delivery conditions.<br /><br />
+        <b>Outcome:</b> Side-by-side delivery-time estimates make it possible to compare how different order and traffic conditions affect an ETA.
+        <ul>
+          <li>Set route distance, traffic, weather, courier, and order details for an instant ETA.</li>
+          <li>Inspect how individual delivery factors shift the predicted delivery time.</li>
+          <li>Compare two order scenarios side-by-side and review the model's evaluation.</li>
+        </ul>
+      </details>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🩺 Diabetes Risk Predictor</h3>
+      <p><code>Machine Learning</code> · <code>R</code> · <code>Shiny</code> · <code>Random Forest</code></p>
+      <a href="https://psvatanak.shinyapps.io/Diabetes_Risk_Predictor/">
+        <img src="https://psvatanak.vercel.app/projects/r.png" alt="Diabetes Risk Predictor concept preview" width="100%" />
+      </a>
+      <p>An R Shiny app that estimates diabetes risk from patient health metrics with a random forest model and a tuned decision threshold.</p>
+      <p>
+        <a href="https://psvatanak.shinyapps.io/Diabetes_Risk_Predictor/"><b>Open Live App ↗</b></a> &nbsp;·&nbsp;
+        <a href="https://github.com/5H31BYYY/Diabetes_Risk_Predictor_R"><b>Source Repo ↗</b></a>
+      </p>
+      <details>
+        <summary><b>▸ Explore Walkthrough & Case Study</b></summary>
+        <br />
+        <b>Goal:</b> Estimate diabetes risk from patient health metrics in an interactive web app.<br /><br />
+        <b>Outcome:</b> An interactive risk estimate that responds to entered health metrics and applies a tuned decision threshold.
+        <ul>
+          <li>Enter patient health metrics to generate an estimated diabetes risk score.</li>
+          <li>Built on a random forest model with a tuned clinical decision threshold.</li>
+          <li>Explore EDA-driven feature analysis to see how health metrics relate to risk.</li>
+        </ul>
+        <sub><i>Note: Educational portfolio project — not a diagnostic tool or substitute for professional medical advice.</i></sub>
+      </details>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📈 Power BI Dashboard</h3>
+      <p><code>Analytics</code> · <code>Power BI</code> · <code>Data Viz</code></p>
+      <a href="https://aupp-my.sharepoint.com/:u:/g/personal/2026525phaut_aupp_edu_kh/IQCc6Zf72R0DQZ0Jf-dm42HFAR6RbaKNsKcT1sWhmot_zHo?e=ErrQKH">
+        <img src="https://psvatanak.vercel.app/projects/power_bi.png" alt="Power BI Sales Analytics Dashboard preview" width="100%" />
+      </a>
+      <p>An interactive Power BI dashboard for exploring sales performance by category and over time, using slicers, comparison charts, and trends.</p>
+      <p>
+        <a href="https://aupp-my.sharepoint.com/:u:/g/personal/2026525phaut_aupp_edu_kh/IQCc6Zf72R0DQZ0Jf-dm42HFAR6RbaKNsKcT1sWhmot_zHo?e=ErrQKH"><b>Open Dashboard ↗</b></a>
+      </p>
+      <details>
+        <summary><b>▸ Explore Walkthrough & Details</b></summary>
+        <br />
+        <b>Goal:</b> Explore sales performance across categories and over time.<br /><br />
+        <b>Outcome:</b> One filterable view for comparing category performance and tracking sales trends over time.
+        <ul>
+          <li>Use interactive slicers to focus the dashboard on specific segments.</li>
+          <li>Compare category performance in the donut and breakdown charts.</li>
+          <li>Follow time-series charts to track how performance changes over time.</li>
+        </ul>
+      </details>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📊 Excel Dashboard</h3>
+      <p><code>Analytics</code> · <code>Excel</code> · <code>PivotTables</code> · <code>PivotCharts</code></p>
+      <a href="https://1drv.ms/x/c/b4c5c8eac58ee9c9/IQCD07OjcifQSo0IxCdtBxAoAdWqmWqcKXs5dpaW0y_bS9M?e=fLxHgA">
+        <img src="https://psvatanak.vercel.app/projects/excel.png" alt="Excel Sales Dashboard preview" width="100%" />
+      </a>
+      <p>An Excel sales dashboard bringing KPI cards, monthly trends, category breakdowns, sales-rep performance, and a geographic profit map together.</p>
+      <p>
+        <a href="https://1drv.ms/x/c/b4c5c8eac58ee9c9/IQCD07OjcifQSo0IxCdtBxAoAdWqmWqcKXs5dpaW0y_bS9M?e=fLxHgA"><b>Open Dashboard ↗</b></a>
+      </p>
+      <details>
+        <summary><b>▸ Explore Walkthrough & Details</b></summary>
+        <br />
+        <b>Goal:</b> Review sales performance by month, category, sales representative, and location.<br /><br />
+        <b>Outcome:</b> A filterable overview of sales and profit by month, category, sales representative, and location.
+        <ul>
+          <li>Start with dynamic KPI cards for an instant overview of sales performance.</li>
+          <li>Filter by month, category, or sales representative with linked slicers.</li>
+          <li>Use the geographic profit map to see how profitability varies by region.</li>
+        </ul>
+      </details>
+    </td>
+  </tr>
+</table>
 
-### 📈 [Power BI Dashboard](https://aupp-my.sharepoint.com/:u:/g/personal/2026525phaut_aupp_edu_kh/IQCc6Zf72R0DQZ0Jf-dm42HFAR6RbaKNsKcT1sWhmot_zHo?e=ErrQKH) · *Analytics*
-A sales analytics dashboard with interactive slicers, donut charts, category comparisons, and time-series trend analysis.
-**Tools:** `Power BI` · `Analytics` · `Data Viz`
+<details>
+  <summary><b>📂 Browse more repositories (Machine Learning, Analytics, Web & Telegram Bots)</b></summary>
+  <br />
 
-### 📊 [Excel Dashboard](https://1drv.ms/x/c/b4c5c8eac58ee9c9/IQCD07OjcifQSo0IxCdtBxAoAdWqmWqcKXs5dpaW0y_bS9M?e=fLxHgA) · *Analytics*
-An interactive sales dashboard with dynamic KPI cards, monthly trends, category breakdowns, sales rep performance, linked slicers, and a geographic profit map.
-**Tools:** `Excel` · `PivotTables` · `PivotCharts`
+| Category | Repository | Highlights |
+| :--- | :--- | :--- |
+| **ML & Data** | [`DSC_Final`](https://github.com/5H31BYYY/DSC_Final) | Zomato Delivery Time Predictor (Python, Scikit-learn, Streamlit) |
+| **ML & Data** | [`Diabetes_Risk_Predictor_R`](https://github.com/5H31BYYY/Diabetes_Risk_Predictor_R) | Clinical-threshold Random Forest risk predictor in R Shiny |
+| **ML & Data** | [`Diabetes_Risk_Predictor_Py`](https://github.com/5H31BYYY/Diabetes_Risk_Predictor_Py) | Python exploration & modeling for diabetes risk prediction |
+| **ML & Data** | [`Data_Analysis_I_Final`](https://github.com/5H31BYYY/Data_Analysis_I_Final) | Statistical & exploratory data analysis final project |
+| **Web** | [`Portfolio`](https://github.com/5H31BYYY/Portfolio) | Personal AI & Data portfolio built with React, TypeScript & Vite |
+| **Automation** | [`Canvas_Telegram_Bot`](https://github.com/5H31BYYY/Canvas_Telegram_Bot) | Telegram bot for tracking Canvas coursework & notifications |
+| **Automation** | [`Tech_News_Bot`](https://github.com/5H31BYYY/Tech_News_Bot) | Automated Telegram bot delivering curated tech news |
+| **Automation** | [`Politics_News_Bot`](https://github.com/5H31BYYY/Politics_News_Bot) | Automated Telegram bot delivering politics news digests |
 
-> Explore interactive previews and walkthroughs on my [portfolio](https://psvatanak.vercel.app/#work), or browse more experiments in my [repositories](https://github.com/5H31BYYY?tab=repositories).
+</details>
 
 ---
 
-## 📫 Contact
+<a id="about"></a>
 
-[![Email](https://img.shields.io/badge/Email-sovannvatanakphaut168@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:sovannvatanakphaut168@gmail.com)
-[![Telegram](https://img.shields.io/badge/Telegram-SH3LBYYYY-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/SH3LBYYYY)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-sovannvatanak--p-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sovannvatanak-p-aa9743400)
-[![Portfolio](https://img.shields.io/badge/Portfolio-psvatanak.vercel.app-000000?style=flat-square&logo=vercel&logoColor=white)](https://psvatanak.vercel.app/)
+## 🙋 About & Journey
+
+> *"Curious by default. Deliberate by habit."* — Learning across disciplines: technology, language, and everything between.
+
+<details open>
+  <summary><b>🎓 01 / Learning Journey</b></summary>
+  <br />
+
+| Status | Track | Institution / Scope | Focus |
+| :--- | :--- | :--- | :--- |
+| `CURRENT` | **B.S. Artificial Intelligence** | **AUPP** | Intelligent systems, data analysis, machine learning, and deep learning |
+| `CURRENT` | **B.A. English Literature** | **IFL, RUPP** | Literature, language, and clear communication alongside technical study |
+| `ONGOING` | **Independent Projects** | **Data & AI** | Building practical analytics and ML projects that make results clear |
+
+</details>
+
+<details>
+  <summary><b>🌏 02 / Background, Languages & Interests</b></summary>
+  <br />
+
+- 🇰🇭 **Based in:** Phnom Penh, Cambodia
+- 🗣️ **Languages:** Khmer–English bilingual · French beginner
+- ⚽ **Outside of code:** Football, music, and travel — most side projects become an excuse to combine curiosity with technology
+- 💼 **Currently open to:** Internships, research/project collaborations, and interesting data or AI problems
+
+</details>
+
+---
+
+<a id="stack"></a>
+
+## 🛠️ Stack & Tools
+
+| Domain | Technologies |
+| :--- | :--- |
+| **01 · Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=flat-square&logo=mathworks&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white) |
+| **02 · Libraries** | ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white) ![Seaborn](https://img.shields.io/badge/Seaborn-4C8CBF?style=flat-square&logoColor=white) ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![Statsmodels](https://img.shields.io/badge/Statsmodels-3F51B5?style=flat-square&logoColor=white) ![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) |
+| **03 · Platforms** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white) ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white) |
+| **04 · Tools & Deploy** | ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) |
+
+<details>
+  <summary><b>🧭 How I put this stack to work</b></summary>
+  <br />
+
+- **Data Exploration & Modeling:** `Python`, `Pandas`, `NumPy`, `SciPy`, `Statsmodels`, `Scikit-learn`, `R`
+- **Interactive Apps & Visualization:** `Streamlit`, `R Shiny`, `Plotly`, `Seaborn`, `Matplotlib`, `Power BI`, `Excel`
+- **Data Storage & Delivery:** `PostgreSQL`, `SQLite`, `SQL`, `Jupyter`, `Git`, `Docker`, `Vercel`
+
+</details>
+
+---
+
+<a id="pulse"></a>
+
+## 📊 GitHub Pulse
+
+<div align="center">
+  <a href="https://github.com/5H31BYYY?tab=repositories">
+    <img src="https://streak-stats.demolab.com/?user=5H31BYYY&background=121214&border=2a2a32&stroke=2a2a32&ring=805CFF&fire=C9FF45&currStreakNum=F1EEE7&sideNums=F1EEE7&currStreakLabel=C9FF45&sideLabels=B9B7FF&dates=AAA7A1&border_radius=12" alt="GitHub Streak Stats for 5H31BYYY" />
+  </a>
+</div>
+
+---
+
+<a id="contact"></a>
+
+## 📫 Say Hello
+
+<div align="center">
+  <p>Have a project, internship, or interesting problem in mind? Reach out — I reply fast.</p>
+
+  <p>
+    <a href="mailto:sovannvatanakphaut168@gmail.com?subject=Hello%20Sovannvatanak!">
+      <img src="https://img.shields.io/badge/Email-sovannvatanakphaut168%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    </a>
+    <a href="https://t.me/SH3LBYYYY">
+      <img src="https://img.shields.io/badge/Telegram-%40SH3LBYYYY-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
+    </a>
+    <a href="https://www.linkedin.com/in/sovannvatanak-p-aa9743400">
+      <img src="https://img.shields.io/badge/LinkedIn-sovannvatanak--p-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    </a>
+    <a href="https://github.com/5H31BYYY/5H31BYYY/issues/new?title=%F0%9F%91%8B+Hello+from+GitHub!&body=Hey+Sovannvatanak%2C+just+dropping+by+to+say+hi!">
+      <img src="https://img.shields.io/badge/Drop_a_Note-Open_Issue-C9FF45?style=for-the-badge&logo=github&logoColor=121214" alt="Drop a Note" />
+    </a>
+  </p>
+
+  <br />
+
+  <sub>Exploring AI, analytics, and literature. ✦ &nbsp;·&nbsp; <a href="#top">Back to top ↑</a></sub>
+</div>
