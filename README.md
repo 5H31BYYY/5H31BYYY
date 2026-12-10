@@ -12,7 +12,7 @@
   <br />
 
   <a href="https://psvatanak.vercel.app/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1300&color=805CFF&center=true&vCenter=true&multiline=false&width=680&height=36&lines=I+turn+data+into+clear+stories.;B.S.+Artificial+Intelligence+%40+AUPP+%C2%B7+B.A.+English+Lit+%40+IFL%2C+RUPP;Curious+by+default.+Deliberate+by+habit.;Open+to+internships%2C+collaborations+%26+interesting+problems+%E2%9C%A6" alt="Typing tagline" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1300&color=805CFF&center=true&vCenter=true&multiline=false&width=680&height=36&lines=I+turn+data+into+clear+stories.;B.S.+Artificial+Intelligence+%40+AUPP+%C2%B7+B.A.+English+Lit+%40+IFL%2C+RUPP;Curious+by+default.+Deliberate+by+habit.;Seeking+AI%2C+Data+Analytics+%26+ML+internships+%28Phnom+Penh+%2F+Remote%29+%E2%9C%A6" alt="Typing tagline" />
   </a>
 
   <br />
@@ -21,8 +21,8 @@
     <a href="https://psvatanak.vercel.app/">
       <img src="https://img.shields.io/badge/Portfolio-psvatanak.vercel.app-121214?style=for-the-badge&logo=vercel&logoColor=C9FF45" alt="Portfolio" />
     </a>
-    <a href="https://drive.google.com/file/d/15rIf5RXwYtdLdT_3-efD-hItBKYxK_2Y/view?usp=drive_link">
-      <img src="https://img.shields.io/badge/CV-View_%26_Download-805CFF?style=for-the-badge&logo=googledrive&logoColor=white" alt="CV" />
+    <a href="https://drive.google.com/uc?export=download&id=15rIf5RXwYtdLdT_3-efD-hItBKYxK_2Y">
+      <img src="https://img.shields.io/badge/CV-Download_PDF-805CFF?style=for-the-badge&logo=googledrive&logoColor=white" alt="Download CV" />
     </a>
     <a href="https://github.com/5H31BYYY/5H31BYYY/issues/new?title=%F0%9F%91%8B+Hey+Sovannvatanak!&body=Hi+Sovannvatanak%2C+I+stopped+by+your+GitHub+profile+and+wanted+to+say+hello!">
       <img src="https://img.shields.io/badge/Guestbook-Say_Hello_%F0%9F%91%8B-C9FF45?style=for-the-badge&logo=github&logoColor=121214" alt="Say Hello" />
@@ -30,12 +30,14 @@
   </p>
 
   <p>
-    <a href="#work"><b>🚀 Selected Work</b></a> &nbsp;·&nbsp;
-    <a href="#about"><b>🙋 About & Journey</b></a> &nbsp;·&nbsp;
-    <a href="#stack"><b>🛠️ Stack & Tools</b></a> &nbsp;·&nbsp;
-    <a href="#pulse"><b>📊 GitHub Pulse</b></a> &nbsp;·&nbsp;
-    <a href="#poll"><b>🗳️ Vote Next</b></a> &nbsp;·&nbsp;
-    <a href="#contact"><b>📫 Say Hello</b></a>
+    <a href="#work"><b>🚀 Projects</b></a> &nbsp;·&nbsp;
+    <a href="#collaborations"><b>🤝 Collaborations</b></a> &nbsp;·&nbsp;
+    <a href="#certifications"><b>🏅 Certifications</b></a> &nbsp;·&nbsp;
+    <a href="#about"><b>🙋 Journey</b></a> &nbsp;·&nbsp;
+    <a href="#stack"><b>🛠️ Stack</b></a> &nbsp;·&nbsp;
+    <a href="#pulse"><b>📊 Pulse</b></a> &nbsp;·&nbsp;
+    <a href="#poll"><b>🗳️ Vote</b></a> &nbsp;·&nbsp;
+    <a href="#contact"><b>📫 Contact</b></a>
   </p>
 </div>
 
@@ -43,9 +45,9 @@
 
 <a id="work"></a>
 
-## 🚀 Selected Work
+## 🚀 Selected Work — Personal Projects
 
-> Click any preview to open the live project, or expand **Walkthrough** to inspect the goal, outcome, and key features.
+> Built independently across analytics and machine learning. Click any preview to open the live project, or expand **Walkthrough** to inspect the goal, outcome, and highlights.
 
 <table width="100%">
   <tr>
@@ -53,9 +55,9 @@
       <h3>🛵 Zomato Delivery Time Predictor</h3>
       <p><code>Machine Learning</code> · <code>Python</code> · <code>Scikit-learn</code> · <code>Streamlit</code></p>
       <a href="https://delitimeprediction.streamlit.app/">
-        <img src="https://psvatanak.vercel.app/projects/zomato_app.png" alt="Zomato Delivery Time Predictor preview" width="100%" />
+        <img src="https://psvatanak.vercel.app/projects/zomato_app.webp" alt="Zomato Delivery Time Predictor preview" width="100%" />
       </a>
-      <p>A Streamlit app that estimates food delivery time from route distance, traffic, weather, courier, and order details using a tuned ML model.</p>
+      <p>A Streamlit app that estimates food delivery time from route distance, traffic, weather, courier, and order details.</p>
       <p>
         <a href="https://delitimeprediction.streamlit.app/"><b>Open Live App ↗</b></a> &nbsp;·&nbsp;
         <a href="https://github.com/5H31BYYY/DSC_Final"><b>Source Repo ↗</b></a>
@@ -76,9 +78,10 @@
       <h3>🩺 Diabetes Risk Predictor</h3>
       <p><code>Machine Learning</code> · <code>R</code> · <code>Shiny</code> · <code>Random Forest</code></p>
       <a href="https://psvatanak.shinyapps.io/Diabetes_Risk_Predictor/">
-        <img src="https://psvatanak.vercel.app/projects/r.png" alt="Diabetes Risk Predictor concept preview" width="100%" />
+        <img src="https://psvatanak.vercel.app/projects/r.webp" alt="Diabetes Risk Predictor concept preview" width="100%" />
       </a>
-      <p>An R Shiny app that estimates diabetes risk from patient health metrics with a random forest model and a tuned decision threshold.</p>
+      <p>An R Shiny app that estimates diabetes risk from patient health metrics with a random forest model and a tuned decision threshold.<br />
+      <sub><i>Illustrative image — shown percentage is not model output.</i></sub></p>
       <p>
         <a href="https://psvatanak.shinyapps.io/Diabetes_Risk_Predictor/"><b>Open Live App ↗</b></a> &nbsp;·&nbsp;
         <a href="https://github.com/5H31BYYY/Diabetes_Risk_Predictor_R"><b>Source Repo ↗</b></a>
@@ -102,7 +105,7 @@
       <h3>📈 Power BI Dashboard</h3>
       <p><code>Analytics</code> · <code>Power BI</code> · <code>Data Viz</code></p>
       <a href="https://aupp-my.sharepoint.com/:u:/g/personal/2026525phaut_aupp_edu_kh/IQCc6Zf72R0DQZ0Jf-dm42HFAR6RbaKNsKcT1sWhmot_zHo?e=ErrQKH">
-        <img src="https://psvatanak.vercel.app/projects/power_bi.png" alt="Power BI Sales Analytics Dashboard preview" width="100%" />
+        <img src="https://psvatanak.vercel.app/projects/power_bi.webp" alt="Power BI Sales Analytics Dashboard preview" width="100%" />
       </a>
       <p>An interactive Power BI dashboard for exploring sales performance by category and over time, using slicers, comparison charts, and trends.</p>
       <p>
@@ -124,7 +127,7 @@
       <h3>📊 Excel Dashboard</h3>
       <p><code>Analytics</code> · <code>Excel</code> · <code>PivotTables</code> · <code>PivotCharts</code></p>
       <a href="https://1drv.ms/x/c/b4c5c8eac58ee9c9/IQCD07OjcifQSo0IxCdtBxAoAdWqmWqcKXs5dpaW0y_bS9M?e=fLxHgA">
-        <img src="https://psvatanak.vercel.app/projects/excel.png" alt="Excel Sales Dashboard preview" width="100%" />
+        <img src="https://psvatanak.vercel.app/projects/excel.webp" alt="Excel Sales Dashboard preview" width="100%" />
       </a>
       <p>An Excel sales dashboard bringing KPI cards, monthly trends, category breakdowns, sales-rep performance, and a geographic profit map together.</p>
       <p>
@@ -145,8 +148,81 @@
   </tr>
 </table>
 
+---
+
+<a id="collaborations"></a>
+
+## 🤝 Collaboration & Course Projects
+
+> University team and course projects across data analysis and software development, with each contributor's role credited.
+
+<table width="100%">
+  <tr>
+    <td width="33%" valign="top">
+      <h4>🌍 What Drives Life Expectancy?</h4>
+      <p><code>Analytics</code> · <code>0.928 Test R²</code></p>
+      <a href="https://github.com/5H31BYYY/Data_Analysis_I_Final">
+        <img src="https://psvatanak.vercel.app/projects/data_i.webp" alt="What Drives Life Expectancy WHO regression analysis preview" width="100%" />
+      </a>
+      <p>Team analysis of WHO life-expectancy data (2000–2015) exploring health indicators and predicting outcomes for unseen countries via country-grouped validation.</p>
+      <p><a href="https://github.com/5H31BYYY/Data_Analysis_I_Final"><b>Open Repository ↗</b></a></p>
+      <details>
+        <summary><b>▸ Role, Results & Team</b></summary>
+        <br />
+        <b>My Contribution:</b> Data preprocessing, EDA, model development, and results evaluation.<br /><br />
+        <b>Outcome:</b> Gradient Boosting achieved the lowest test RMSE at <b>2.59 years</b> (MAE 1.95, <b>R² 0.928</b>) vs. 9.95 baseline; Random Forest was close at 2.65 years.<br /><br />
+        <b>Stack:</b> <code>Supervised Regression</code> · <code>Random Forest</code> · <code>Gradient Boosting</code> · <code>GroupKFold</code><br /><br />
+        <b>Team:</b> PHAUT Sovannvatanak · KHOV Seangngy
+      </details>
+    </td>
+    <td width="33%" valign="top">
+      <h4>🎓 AUPP Academic Connect</h4>
+      <p><code>Software Dev</code> · <code>1–10 Seats</code></p>
+      <a href="https://github.com/HENGtech147/CS-A-Final-Project/tree/sqlite-db-dark-theme">
+        <img src="https://psvatanak.vercel.app/projects/cs_a.webp" alt="AUPP Academic Connect desktop booking app preview" width="100%" />
+      </a>
+      <p>Desktop app for arranging extra lectures — students find professors and book individual or group sessions while professors manage availability and bookings.</p>
+      <p><a href="https://github.com/HENGtech147/CS-A-Final-Project/tree/sqlite-db-dark-theme"><b>Open GitHub Branch ↗</b></a></p>
+      <details>
+        <summary><b>▸ Role, Features & Team</b></summary>
+        <br />
+        <b>My Contribution:</b> Front-end and database design.<br /><br />
+        <b>Highlights:</b>
+        <ul>
+          <li>Find professors and request individual or group sessions.</li>
+          <li>Track lecture requests and bookings.</li>
+          <li>Manage professor availability in a dark-themed desktop UI.</li>
+        </ul>
+        <b>Stack:</b> <code>Python</code> · <code>Tkinter</code> · <code>SQLite</code><br /><br />
+        <b>Team:</b> CHHAI Sokheng · MOEUN Ratharun · PHAUT Sovannvatanak
+      </details>
+    </td>
+    <td width="33%" valign="top">
+      <h4>🎬 CineBot</h4>
+      <p><code>Software Dev</code> · <code>Java CLI</code></p>
+      <a href="#contact">
+        <img src="https://psvatanak.vercel.app/projects/java.webp" alt="CineBot terminal cinema ticket chatbot preview" width="100%" />
+      </a>
+      <p>A Java terminal cinema ticket chatbot that understands natural sentences, guides movie and seat bookings, orders snacks, and saves receipts for later lookup.</p>
+      <p><a href="#contact"><b>Ask About Project ↗</b></a></p>
+      <details>
+        <summary><b>▸ Highlights & Details</b></summary>
+        <br />
+        <b>Course:</b> Java Course Project <i>(source code not published online)</i>.<br /><br />
+        <b>Highlights:</b>
+        <ul>
+          <li>Find movies and showtimes using titles, genres, or casual phrases.</li>
+          <li>Book seats, order snacks, and confirm a receipt.</li>
+          <li>Look up saved receipts by ID or customer details via CSV persistence.</li>
+        </ul>
+        <b>Stack:</b> <code>Java</code> · <code>Chatbot</code> · <code>CSV Persistence</code>
+      </details>
+    </td>
+  </tr>
+</table>
+
 <details>
-  <summary><b>📂 Browse more repositories (Machine Learning, Analytics, Web & Telegram Bots)</b></summary>
+  <summary><b>📂 Browse all public repositories (ML, Analytics, Web & Telegram Bots)</b></summary>
   <br />
 
 | Category | Repository | Highlights |
@@ -154,13 +230,57 @@
 | **ML & Data** | [`DSC_Final`](https://github.com/5H31BYYY/DSC_Final) | Zomato Delivery Time Predictor (Python, Scikit-learn, Streamlit) |
 | **ML & Data** | [`Diabetes_Risk_Predictor_R`](https://github.com/5H31BYYY/Diabetes_Risk_Predictor_R) | Clinical-threshold Random Forest risk predictor in R Shiny |
 | **ML & Data** | [`Diabetes_Risk_Predictor_Py`](https://github.com/5H31BYYY/Diabetes_Risk_Predictor_Py) | Python exploration & modeling for diabetes risk prediction |
-| **ML & Data** | [`Data_Analysis_I_Final`](https://github.com/5H31BYYY/Data_Analysis_I_Final) | Statistical & exploratory data analysis final project |
+| **ML & Data** | [`Data_Analysis_I_Final`](https://github.com/5H31BYYY/Data_Analysis_I_Final) | WHO life-expectancy regression analysis (`R² 0.928`, GroupKFold) |
 | **Web** | [`Portfolio`](https://github.com/5H31BYYY/Portfolio) | Personal AI & Data portfolio built with React, TypeScript & Vite |
+| **Automation** | [`Crypto_Forex_Tele_Bot`](https://github.com/5H31BYYY/Crypto_Forex_Tele_Bot) | Automated Telegram bot for crypto & forex market updates |
 | **Automation** | [`Canvas_Telegram_Bot`](https://github.com/5H31BYYY/Canvas_Telegram_Bot) | Telegram bot for tracking Canvas coursework & notifications |
 | **Automation** | [`Tech_News_Bot`](https://github.com/5H31BYYY/Tech_News_Bot) | Automated Telegram bot delivering curated tech news |
 | **Automation** | [`Politics_News_Bot`](https://github.com/5H31BYYY/Politics_News_Bot) | Automated Telegram bot delivering politics news digests |
 
 </details>
+
+---
+
+<a id="certifications"></a>
+
+## 🏅 Verified Certifications
+
+> Selected Coursera specializations and technical courses backing up my work in AI, SQL, and Python. Click any certificate to verify directly on Coursera.
+
+<table width="100%">
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://www.coursera.org/account/accomplishments/specialization/3H4Q0TDWZRNN">
+        <img src="https://psvatanak.vercel.app/certificates/google-ai.webp" alt="Google AI Professional Certificate from Coursera" width="100%" />
+      </a>
+      <h4>Google AI Professional Certificate</h4>
+      <p><b>Google · Coursera</b> &nbsp;·&nbsp; <code>JUL 2026</code></p>
+      <p>7-course specialization focused on applied AI for data analysis, coding, research, and responsible AI workflows.</p>
+      <p><code>Applied AI</code> · <code>Data Analysis</code> · <code>7 Courses</code></p>
+      <p><a href="https://www.coursera.org/account/accomplishments/specialization/3H4Q0TDWZRNN"><b>Verify Credential ↗</b></a></p>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://www.coursera.org/account/accomplishments/records/UH2MIAAMUA6V">
+        <img src="https://psvatanak.vercel.app/certificates/ibm-sql.webp" alt="IBM Databases and SQL for Data Science with Python Certificate" width="100%" />
+      </a>
+      <h4>Databases and SQL for Data Science with Python</h4>
+      <p><b>IBM · Coursera</b> &nbsp;·&nbsp; <code>JUL 2026</code></p>
+      <p>Relational database fundamentals, SQL querying, and working with SQL databases in Python for data analysis.</p>
+      <p><code>SQL</code> · <code>Databases</code> · <code>Python</code></p>
+      <p><a href="https://www.coursera.org/account/accomplishments/records/UH2MIAAMUA6V"><b>Verify Credential ↗</b></a></p>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://www.coursera.org/account/accomplishments/records/YKCXPIULH3EG">
+        <img src="https://psvatanak.vercel.app/certificates/google-python.webp" alt="Google Crash Course on Python Certificate" width="100%" />
+      </a>
+      <h4>Crash Course on Python</h4>
+      <p><b>Google · Coursera</b> &nbsp;·&nbsp; <code>MAY 2026</code></p>
+      <p>Core Python programming foundations, data structures, and practical scripting for automation and analysis.</p>
+      <p><code>Python</code> · <code>Programming</code></p>
+      <p><a href="https://www.coursera.org/account/accomplishments/records/YKCXPIULH3EG"><b>Verify Credential ↗</b></a></p>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -189,7 +309,7 @@
 - 🇰🇭 **Based in:** Phnom Penh, Cambodia
 - 🗣️ **Languages:** Khmer–English bilingual · French beginner
 - ⚽ **Outside of code:** Football, music, and travel — most side projects become an excuse to combine curiosity with technology
-- 💼 **Currently open to:** Internships, research/project collaborations, and interesting data or AI problems
+- 💼 **Currently seeking:** Internships in **AI, data analytics, or machine learning** in Phnom Penh, Cambodia, or remotely (open to collaborations too!)
 
 </details>
 
@@ -282,7 +402,8 @@ flowchart LR
 ## 📫 Say Hello
 
 <div align="center">
-  <p>Have a project, internship, or interesting problem in mind? Reach out — I reply fast.</p>
+  <p><b>Seeking internships in AI, data analytics, or machine learning in Phnom Penh, Cambodia, or remotely.</b><br />
+  Open to collaborations too. Reach out — I reply fast.</p>
 
   <p>
     <a href="mailto:sovannvatanakphaut168@gmail.com?subject=Hello%20Sovannvatanak!">
@@ -291,8 +412,14 @@ flowchart LR
     <a href="https://t.me/SH3LBYYYY">
       <img src="https://img.shields.io/badge/Telegram-%40SH3LBYYYY-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
     </a>
+    <a href="https://wa.me/85585656426">
+      <img src="https://img.shields.io/badge/WhatsApp-Chat_Now-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
+    </a>
     <a href="https://www.linkedin.com/in/sovannvatanak-p-aa9743400">
       <img src="https://img.shields.io/badge/LinkedIn-sovannvatanak--p-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    </a>
+    <a href="https://drive.google.com/uc?export=download&id=15rIf5RXwYtdLdT_3-efD-hItBKYxK_2Y">
+      <img src="https://img.shields.io/badge/CV-Download_PDF-805CFF?style=for-the-badge&logo=googledrive&logoColor=white" alt="Download CV" />
     </a>
     <a href="https://github.com/5H31BYYY/5H31BYYY/issues/new?title=%F0%9F%91%8B+Hello+from+GitHub!&body=Hey+Sovannvatanak%2C+just+dropping+by+to+say+hi!">
       <img src="https://img.shields.io/badge/Drop_a_Note-Open_Issue-C9FF45?style=for-the-badge&logo=github&logoColor=121214" alt="Drop a Note" />
