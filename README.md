@@ -12,7 +12,7 @@
   <br />
 
   <a href="https://psvatanak.vercel.app/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1300&color=805CFF&center=true&vCenter=true&multiline=false&width=680&height=36&lines=I+turn+data+into+clear+stories.;B.S.+Artificial+Intelligence+%40+AUPP+%C2%B7+B.A.+English+Lit+%40+IFL%2C+RUPP;Curious+by+default.+Deliberate+by+habit.;Seeking+AI%2C+Data+Analytics+%26+ML+internships+%28Phnom+Penh+%2F+Remote%29+%E2%9C%A6" alt="Typing tagline" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1300&color=805CFF&center=true&vCenter=true&multiline=false&width=680&height=36&lines=I+turn+data+into+clear+stories.;B.Sc.+Artificial+Intelligence+%40+AUPP+%C2%B7+B.Ed.+TEFL+%40+IFL%2C+RUPP;Curious+by+default.+Deliberate+by+habit.;Seeking+AI%2C+Data+Analytics+%26+ML+internships+%28Phnom+Penh+%2F+Remote%29+%E2%9C%A6" alt="Typing tagline" />
   </a>
 
   <br />
@@ -22,7 +22,10 @@
       <img src="https://img.shields.io/badge/Portfolio-psvatanak.vercel.app-121214?style=for-the-badge&logo=vercel&logoColor=C9FF45" alt="Portfolio" />
     </a>
     <a href="https://drive.google.com/uc?export=download&id=15rIf5RXwYtdLdT_3-efD-hItBKYxK_2Y">
-      <img src="https://img.shields.io/badge/CV-Download_PDF-805CFF?style=for-the-badge&logo=googledrive&logoColor=white" alt="Download CV" />
+      <img src="https://img.shields.io/badge/CV-English-805CFF?style=for-the-badge&logo=googledrive&logoColor=white" alt="Download CV in English" />
+    </a>
+    <a href="https://drive.google.com/uc?export=download&id=1zbOWSyHy5r3QNC8WEbuT8LoNmFWsIXix">
+      <img src="https://img.shields.io/badge/CV-Fran%C3%A7ais-805CFF?style=for-the-badge&logo=googledrive&logoColor=white" alt="Download CV in French" />
     </a>
     <a href="https://github.com/5H31BYYY/5H31BYYY/issues/new?title=%F0%9F%91%8B+Hey+Sovannvatanak!&body=Hi+Sovannvatanak%2C+I+stopped+by+your+GitHub+profile+and+wanted+to+say+hello!">
       <img src="https://img.shields.io/badge/Guestbook-Say_Hello_%F0%9F%91%8B-C9FF45?style=for-the-badge&logo=github&logoColor=121214" alt="Say Hello" />
@@ -32,6 +35,7 @@
   <p>
     <a href="#work"><b>🚀 Projects</b></a> &nbsp;·&nbsp;
     <a href="#collaborations"><b>🤝 Collaborations</b></a> &nbsp;·&nbsp;
+    <a href="#achievements"><b>🏆 Achievements</b></a> &nbsp;·&nbsp;
     <a href="#certifications"><b>🏅 Certifications</b></a> &nbsp;·&nbsp;
     <a href="#about"><b>🙋 Journey</b></a> &nbsp;·&nbsp;
     <a href="#stack"><b>🛠️ Stack</b></a> &nbsp;·&nbsp;
@@ -158,7 +162,7 @@
 
 <table width="100%">
   <tr>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <h4>🌍 What Drives Life Expectancy?</h4>
       <p><code>Analytics</code> · <code>0.928 Test R²</code></p>
       <a href="https://github.com/5H31BYYY/Data_Analysis_I_Final">
@@ -175,14 +179,14 @@
         <b>Team:</b> PHAUT Sovannvatanak · KHOV Seangngy
       </details>
     </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <h4>🎓 AUPP Academic Connect</h4>
       <p><code>Software Dev</code> · <code>1–10 Seats</code></p>
-      <a href="https://github.com/HENGtech147/CS-A-Final-Project/tree/sqlite-db-dark-theme">
+      <a href="#contact">
         <img src="https://psvatanak.vercel.app/projects/cs_a.webp" alt="AUPP Academic Connect desktop booking app preview" width="100%" />
       </a>
       <p>Desktop app for arranging extra lectures — students find professors and book individual or group sessions while professors manage availability and bookings.</p>
-      <p><a href="https://github.com/HENGtech147/CS-A-Final-Project/tree/sqlite-db-dark-theme"><b>Open GitHub Branch ↗</b></a></p>
+      <p><a href="#contact"><b>Ask About Project ↗</b></a></p>
       <details>
         <summary><b>▸ Role, Features & Team</b></summary>
         <br />
@@ -197,7 +201,9 @@
         <b>Team:</b> CHHAI Sokheng · MOEUN Ratharun · PHAUT Sovannvatanak
       </details>
     </td>
-    <td width="33%" valign="top">
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h4>🎬 CineBot</h4>
       <p><code>Software Dev</code> · <code>Java CLI</code></p>
       <a href="#contact">
@@ -218,11 +224,34 @@
         <b>Stack:</b> <code>Java</code> · <code>Chatbot</code> · <code>CSV Persistence</code>
       </details>
     </td>
+    <td width="50%" valign="top">
+      <h4>📦 Inventory Management System</h4>
+      <p><code>Software Dev</code> · <code>Python CLI</code></p>
+      <a href="#contact">
+        <img src="https://psvatanak.vercel.app/projects/cs_survey.webp" alt="Inventory Management System project cover with a stock table and low-stock alert" width="100%" />
+      </a>
+      <p>A Python console app for small shops: add products, update stock, search inventory, and flag items that need restocking.</p>
+      <p><a href="#contact"><b>Ask About Project ↗</b></a></p>
+      <details>
+        <summary><b>▸ Role, Features & Team</b></summary>
+        <br />
+        <b>My Contribution:</b> Quantity updates through restocking, sales, or exact counts, with validation to prevent negative stock and overselling.<br /><br />
+        <b>Highlights:</b>
+        <ul>
+          <li>Add products with generated IDs and input checks.</li>
+          <li>Search by partial, case-insensitive product name.</li>
+          <li>List products at or below the 10-unit low-stock threshold.</li>
+        </ul>
+        <b>Stack:</b> <code>Python</code> · <code>Console App</code> · <code>Input Validation</code><br /><br />
+        <b>Team:</b> HOK Meng · PHAUT Sovannvatanak · KHOV Seangngy · HENG Sovathanak · SRENG Sereivadna<br /><br />
+        <sub><i>Note: Course prototype — inventory is held in memory and not saved between sessions.</i></sub>
+      </details>
+    </td>
   </tr>
 </table>
 
 <details>
-  <summary><b>📂 Browse all public repositories (ML, Analytics, Web & Telegram Bots)</b></summary>
+  <summary><b>📂 Browse all repositories (ML, Analytics, Web & Telegram Bots)</b></summary>
   <br />
 
 | Category | Repository | Highlights |
@@ -232,12 +261,52 @@
 | **ML & Data** | [`Diabetes_Risk_Predictor_Py`](https://github.com/5H31BYYY/Diabetes_Risk_Predictor_Py) | Python exploration & modeling for diabetes risk prediction |
 | **ML & Data** | [`Data_Analysis_I_Final`](https://github.com/5H31BYYY/Data_Analysis_I_Final) | WHO life-expectancy regression analysis (`R² 0.928`, GroupKFold) |
 | **Web** | [`Portfolio`](https://github.com/5H31BYYY/Portfolio) | Personal AI & Data portfolio built with React, TypeScript & Vite |
-| **Automation** | [`Crypto_Forex_Tele_Bot`](https://github.com/5H31BYYY/Crypto_Forex_Tele_Bot) | Automated Telegram bot for crypto & forex market updates |
-| **Automation** | [`Canvas_Telegram_Bot`](https://github.com/5H31BYYY/Canvas_Telegram_Bot) | Telegram bot for tracking Canvas coursework & notifications |
-| **Automation** | [`Tech_News_Bot`](https://github.com/5H31BYYY/Tech_News_Bot) | Automated Telegram bot delivering curated tech news |
-| **Automation** | [`Politics_News_Bot`](https://github.com/5H31BYYY/Politics_News_Bot) | Automated Telegram bot delivering politics news digests |
+| **Automation** | `Crypto_Forex_Tele_Bot` 🔒 | Automated Telegram bot for crypto & forex market updates |
+| **Automation** | `Canvas_Telegram_Bot` 🔒 | Telegram bot for tracking Canvas coursework & notifications |
+| **Automation** | `Tech_News_Bot` 🔒 | Automated Telegram bot delivering curated tech news |
+| **Automation** | `Politics_News_Bot` 🔒 | Automated Telegram bot delivering politics news digests |
+
+<sub>🔒 Private repository — <a href="#contact">ask me</a> about it.</sub>
 
 </details>
+
+---
+
+<a id="achievements"></a>
+
+## 🏆 Achievements
+
+> **Top 20** at the **Open Data X AI Venture Hackathon 1.0** · `DEC 2026`
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kasekor.onrender.com/">
+        <img src="https://psvatanak.vercel.app/projects/kasekor.webp" alt="Kasekor login page with separate portals for cassava buyers and sellers" width="100%" />
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🌱 Kasekor</h3>
+      <p><code>Product Design</code> · <code>Product Management</code> · <code>UI/UX</code></p>
+      <p>A web app that connects Cambodian cassava farmers with local processors, using open data.</p>
+      <p><b>My Role:</b> Product designer and manager, also contributing to UI/UX.</p>
+      <p><a href="https://kasekor.onrender.com/"><b>Open Live App ↗</b></a></p>
+      <details>
+        <summary><b>▸ Problem, Solution & Team</b></summary>
+        <br />
+        <b>Problem:</b> Farmers can't find reliable buyers, and processors can't get a steady supply.<br /><br />
+        <b>Solution:</b> Farmers list their harvest for free. Buyers find supply that fits their volume, location, and timing, in Khmer, English, or Chinese.<br /><br />
+        <b>Team:</b>
+        <ul>
+          <li>PHAUT Sovannvatanak — Product design and management, UI/UX</li>
+          <li>CHHEN Lyheng — Business and operations</li>
+          <li>HON Venghong — AI and backend</li>
+          <li>CHHAI Sokheng — Front-end and UI/UX</li>
+        </ul>
+      </details>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -296,8 +365,8 @@
 
 | Status | Track | Institution / Scope | Focus |
 | :--- | :--- | :--- | :--- |
-| `CURRENT` | **B.S. Artificial Intelligence** | **AUPP** | Intelligent systems, data analysis, machine learning, and deep learning |
-| `CURRENT` | **B.A. English Literature** | **IFL, RUPP** | Literature, language, and clear communication alongside technical study |
+| `CURRENT` | **B.Sc. in Artificial Intelligence** | **AUPP** | Intelligent systems, data analysis, machine learning, and deep learning |
+| `CURRENT` | **B.Ed. in TEFL** | **IFL, RUPP** | English language teaching and communication alongside technical study |
 | `ONGOING` | **Independent Projects** | **Data & AI** | Building practical analytics and ML projects that make results clear |
 
 </details>
@@ -419,7 +488,10 @@ flowchart LR
       <img src="https://img.shields.io/badge/LinkedIn-sovannvatanak--p-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
     <a href="https://drive.google.com/uc?export=download&id=15rIf5RXwYtdLdT_3-efD-hItBKYxK_2Y">
-      <img src="https://img.shields.io/badge/CV-Download_PDF-805CFF?style=for-the-badge&logo=googledrive&logoColor=white" alt="Download CV" />
+      <img src="https://img.shields.io/badge/CV-English-805CFF?style=for-the-badge&logo=googledrive&logoColor=white" alt="Download CV in English" />
+    </a>
+    <a href="https://drive.google.com/uc?export=download&id=1zbOWSyHy5r3QNC8WEbuT8LoNmFWsIXix">
+      <img src="https://img.shields.io/badge/CV-Fran%C3%A7ais-805CFF?style=for-the-badge&logo=googledrive&logoColor=white" alt="Download CV in French" />
     </a>
     <a href="https://github.com/5H31BYYY/5H31BYYY/issues/new?title=%F0%9F%91%8B+Hello+from+GitHub!&body=Hey+Sovannvatanak%2C+just+dropping+by+to+say+hi!">
       <img src="https://img.shields.io/badge/Drop_a_Note-Open_Issue-C9FF45?style=for-the-badge&logo=github&logoColor=121214" alt="Drop a Note" />
@@ -428,5 +500,5 @@ flowchart LR
 
   <br />
 
-  <sub>Exploring AI, analytics, and literature. ✦ &nbsp;·&nbsp; <a href="#top">Back to top ↑</a></sub>
+  <sub>Exploring AI, analytics, and language teaching. ✦ &nbsp;·&nbsp; <a href="#top">Back to top ↑</a></sub>
 </div>
